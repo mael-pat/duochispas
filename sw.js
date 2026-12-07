@@ -1,4 +1,4 @@
-var CACHE = 'duochispas-c7d56acc9b';
+var CACHE = 'duochispas-0e6e0011ef';
 var ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png', 'pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ARCHIVOS); }).then(function () { return self.skipWaiting(); }));
